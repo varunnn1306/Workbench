@@ -1,11 +1,11 @@
-Setting up CMake :
-    Create "CMakeLists.txt" in main folder
-    Create "CMakePresets.json" in main folder
-    Open CMake Tools Tab
-    Select preset made in "CMakePresets.json" (default) as the kit for "Configure"
+### Setting up CMake :
+    1. Create "CMakeLists.txt" in main folder
+    2. Create "CMakePresets.json" in main folder
+    3. Open CMake Tools Tab
+    4. Select preset made in "CMakePresets.json" (default) as the kit for "Configure"
 
-To compile and run :
-    Open CMake Tools Tab
-    Configure
-    Build
-    Run from the "Play" button in bottom left
+### To compile and run :
+    1. Open CMake Tools Tab
+    2. Configure
+    3. Build
+    4. Run from the "Play" button in bottom left
