@@ -1,6 +1,6 @@
-## Architecture
+# Architecture
 
-# Basic Workflow
+## Basic Workflow
 1. Input -  CLI/GUI
 2. Indetify request requirements and associated data - Application Services
 3. Instruct repositories to pull appropriate data - Application Services
