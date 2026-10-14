@@ -1,0 +1,15 @@
+# CMake build output
+/build/
+/cmake-build-*/
+
+# Local CMake configuration
+CMakePresets.json
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+*.pdb
